@@ -1,0 +1,15 @@
+{
+  "name": "llm-translator-application",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Прикладной уровень LLM-переводчика (вариант LLM-2)",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "start": "npm run start --prefix server",
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
